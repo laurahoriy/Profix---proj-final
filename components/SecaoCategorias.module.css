@@ -1,0 +1,73 @@
+.secao {
+  background-color: var(--preto-medio);
+  padding: 3.5rem 4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.grade {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+  flex-wrap: wrap;
+}
+
+.cartao {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: transform 0.25s;
+}
+
+.cartao:hover {
+  transform: translateY(-6px);
+}
+
+.cartao:hover .circulo {
+  background: var(--teal);
+  box-shadow: 0 0 28px rgba(26, 168, 154, 0.5);
+}
+
+.circulo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: var(--teal-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.25s, box-shadow 0.25s;
+}
+
+.icone {
+  display: block;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+.nome {
+  font-family: var(--fonte-corpo);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--branco);
+  letter-spacing: 0.01em;
+}
+
+@media (max-width: 640px) {
+  .secao {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .grade {
+    gap: 2rem;
+  }
+
+  .circulo {
+    width: 82px;
+    height: 82px;
+  }
+}

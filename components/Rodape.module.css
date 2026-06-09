@@ -1,0 +1,67 @@
+.rodape {
+  background-color: var(--teal-dark);
+  padding: 3rem 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.logo {
+  filter: none;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--fonte-corpo);
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.linha:hover {
+  color: var(--branco);
+}
+
+.iconeContato {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.direitos {
+  font-family: var(--fonte-corpo);
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.65);
+  font-weight: 300;
+  margin-top: 0.25rem;
+  text-align: right;
+}
+
+@media (max-width: 640px) {
+  .rodape {
+    flex-direction: column;
+    align-items: center;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+  }
+
+  .contato {
+    align-items: center;
+  }
+
+  .direitos {
+    text-align: center;
+  }
+}
